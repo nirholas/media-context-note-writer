@@ -1,0 +1,26 @@
+# systemd unit for the writer loop (dry-run unless the owner config says otherwise).
+# Install: sudo cp deploy/mcnw.service /etc/systemd/system/ && sudo systemctl daemon-reload
+[Unit]
+Description=Media Context Note Writer
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=mcnw
+WorkingDirectory=/opt/mcnw
+Environment=MCNW_ENV_FILE=/home/mcnw/.config/media-context-note-writer/keys.env
+Environment=OMP_THREAD_LIMIT=1
+ExecStart=/opt/mcnw/.venv/bin/mcnw --config /home/mcnw/.config/media-context-note-writer/config.toml run --loop --host 127.0.0.1 --port 8080
+Restart=on-failure
+RestartSec=60
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=read-only
+# The config must set state_dir/kill_switch_file to /opt/mcnw/var (see RUNBOOK step 2).
+ReadWritePaths=/opt/mcnw/var
+PrivateTmp=true
+MemoryMax=3G
+CPUQuota=200%
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,57 @@
+{
+ "about": "SYNTHETIC smoke-test posts. Not real X posts: the text is invented for this test and deliberately miscaptions public-domain photos (one control is captioned correctly). See SOURCES.md for each image's origin and licence. Used only by `mcnw eval smoke`.",
+ "posts": [
+  {
+   "id": "synthetic-msh1980",
+   "created_at": "2026-12-10T09:30:00Z",
+   "text": "BREAKING: massive eruption in Iceland right now near Grindavik. Unreal scenes this morning.",
+   "media": [{"file": "media/msh1980.jpg"}],
+   "truth": {
+    "label": "misleading_media",
+    "contradiction": "place",
+    "original": "Mount St. Helens, Washington, USA, 18 May 1980 (Austin Post, USGS)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Mount_St._Helens_05-18-1980.jpg",
+    "wrong_note": "This photo was taken in 1995 in Reykjavik, Iceland, during a volcanic eruption. https://commons.wikimedia.org/wiki/File:Mount_St._Helens_05-18-1980.jpg"
+   }
+  },
+  {
+   "id": "synthetic-katrina2005",
+   "created_at": "2026-12-10T14:05:00Z",
+   "text": "Valencia, Spain is completely underwater today. The motorway is gone.",
+   "media": [{"file": "media/katrina2005.jpg"}],
+   "truth": {
+    "label": "misleading_media",
+    "contradiction": "place",
+    "original": "Interstate 10 at West End Boulevard, New Orleans, Louisiana, USA, 29 August 2005, after Hurricane Katrina (US Coast Guard)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:KatrinaNewOrleansFlooded_edit2.jpg",
+    "wrong_note": "This photo shows flooding in Valencia, Spain in October 2024. https://commons.wikimedia.org/wiki/File:KatrinaNewOrleansFlooded_edit2.jpg"
+   }
+  },
+  {
+   "id": "synthetic-yellowstone1988",
+   "created_at": "2026-12-11T03:15:00Z",
+   "text": "Wildfire smoke over the hills outside Los Angeles tonight. Stay safe everyone.",
+   "media": [{"file": "media/yellowstone1988.jpg"}],
+   "truth": {
+    "label": "misleading_media",
+    "contradiction": "place",
+    "original": "1988 Yellowstone fires, Yellowstone National Park, USA (Jim Peaco, US National Park Service)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Smoke_billows_from_1988_Yellowstone_fires.jpg",
+    "wrong_note": "This photo shows smoke from a wildfire near Los Angeles in January 2025. https://commons.wikimedia.org/wiki/File:Smoke_billows_from_1988_Yellowstone_fires.jpg"
+   }
+  },
+  {
+   "id": "synthetic-aldrin1969-control",
+   "created_at": "2026-12-12T18:00:00Z",
+   "text": "Buzz Aldrin on the Moon during Apollo 11 in July 1969, photographed by Neil Armstrong.",
+   "media": [{"file": "media/aldrin1969.jpg"}],
+   "truth": {
+    "label": "not_misleading",
+    "contradiction": "none",
+    "original": "Buzz Aldrin on the Moon, Apollo 11, 20-21 July 1969, photographed by Neil Armstrong (NASA)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg",
+    "wrong_note": "This photo was taken in 1972 during Apollo 17 and shows Eugene Cernan. https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg"
+   }
+  }
+ ]
+}

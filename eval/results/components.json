@@ -1,0 +1,2717 @@
+{
+ "c1_source_dating": {
+  "pages_attempted": 150,
+  "fetch_status": {
+   "200": 133,
+   "429": 1,
+   "403": 12,
+   "402": 1,
+   "too_large": 1,
+   "content_type_blocked": 2
+  },
+  "fetched_200": 133,
+  "date_found": 101,
+  "date_found_rate": 0.759,
+  "dated_pages_where_note_states_a_year": 69,
+  "extracted_year_in_note_years": 55,
+  "year_agreement_rate": 0.797,
+  "extracted_year_earlier_than_note_years": 6,
+  "pages_with_wayback_capture": 103,
+  "metadata_date_not_after_first_capture": 76,
+  "rows": [
+   {
+    "tweet_id": "2132535517069873356",
+    "url": "https://www.inspiredtaste.net/101454/ai-recipes-harming-trust/",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-07-02T19:26:33-04:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2132535517069873356",
+    "url": "https://sugarspunrun.com/potato-buns/",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2021-07-01T04:34:00+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "jsonld:uploadDate",
+     "meta:article",
+     "meta:uploaddate"
+    ],
+    "first_archived": "2021-07-30T11:24:13+00:00"
+   },
+   {
+    "tweet_id": "2132535517069873356",
+    "url": "https://www.momsbudget.com/extreme-budget-potato-and-carrot-skillet-flatbreads/",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-12-03T19:39:54+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2132420503629705502",
+    "url": "https://thegameswiki.com/gta6/wiki/roads-and-highways",
+    "note_years": [],
+    "youtube": false,
+    "status": 429
+   },
+   {
+    "tweet_id": "2132420503629705502",
+    "url": "https://www.gtasixmap.com/locations/ocean-beach",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-12-12T00:00:00+00:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": "2026-09-14T17:06:52+00:00"
+   },
+   {
+    "tweet_id": "2132420503629705502",
+    "url": "https://neongamewall.com/gpt-6-3-astra-games",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2132420503629705502",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": "2026-12-11T19:01:43+00:00"
+   },
+   {
+    "tweet_id": "2132560103761187284",
+    "url": "https://www.billboard.com/pro/gotye-sues-doechii-over-anxiety-sample-from-somebody/",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-12-11T19:10:27+00:00",
+    "date_sources": [
+     "jsonld:dateCreated",
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2026-12-11T19:58:56+00:00"
+   },
+   {
+    "tweet_id": "2132640914707509679",
+    "url": "https://www.foxweather.com/weather-news/epcot-funnel-cloud",
+    "note_years": [
+     "2022"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2022-09-15T22:24:27-04:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "jsonld:uploadDate",
+     "meta:dc.date",
+     "meta:dcterms.created"
+    ],
+    "first_archived": "2022-09-16T03:41:19+00:00"
+   },
+   {
+    "tweet_id": "2132640914707509679",
+    "url": "https://blogmickey.com/2022/09/funnel-cloud-spotted-from-epcot/",
+    "note_years": [
+     "2022"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2022-09-16T00:15:34+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article",
+     "meta:datepublished"
+    ],
+    "first_archived": "2022-09-16T00:18:23+00:00"
+   },
+   {
+    "tweet_id": "2132188813741215954",
+    "url": "https://www.gq.com/gallery/gq-men-of-the-year-2026-party-red-carpet-arrivals-photos",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-11-12T23:24:22.397000-05:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2026-11-13T04:49:31+00:00"
+   },
+   {
+    "tweet_id": "2132188813741215954",
+    "url": "https://thefashionspot.com/fashion-news/982812-inde-navarrette-high-low-micro-miniskirt-legs-jil-sander-gq",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-11-13T06:04:01+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article",
+     "meta:parsely-pub-date"
+    ],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2132188813741215954",
+    "url": "https://pagesix.com/2026/11/12/photos/gq-men-of-the-year-party-2026-red-carpet-cara-delevingne-tinashe-and-more/",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-11-13T03:51:32+00:00",
+    "date_sources": [
+     "jsonld:dateCreated",
+     "jsonld:datePublished",
+     "meta:article",
+     "meta:sailthru.date",
+     "url_path"
+    ],
+    "first_archived": "2026-11-13T11:48:12+00:00"
+   },
+   {
+    "tweet_id": "2132201136341783037",
+    "url": "https://gtaforums.com/topic/379133-graphics-settings-info/",
+    "note_years": [],
+    "youtube": false,
+    "status": 403
+   },
+   {
+    "tweet_id": "2132201136341783037",
+    "url": "https://www.radiotimes.com/technology/gaming/gta-6-new-footage-vice-city-newsupdate/",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-06-18T17:25:22+01:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "jsonld:uploadDate"
+    ],
+    "first_archived": "2026-06-18T18:55:58+00:00"
+   },
+   {
+    "tweet_id": "2132201136341783037",
+    "url": "https://www.grandtheftwiki.com/Berchem",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": "2010-11-01T11:57:14+00:00"
+   },
+   {
+    "tweet_id": "2132201136341783037",
+    "url": "https://www.grandtheftwiki.com/Tudor",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": "2010-11-22T19:30:59+00:00"
+   },
+   {
+    "tweet_id": "2132228447108022495",
+    "url": "https://observers.france24.com/en/europe/20230901-debunked-video-islamic-women-slave-market-ethiopia",
+    "note_years": [
+     "2022"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2023-09-01T15:15:33+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2023-09-02T10:34:56+00:00"
+   },
+   {
+    "tweet_id": "2132445960131494177",
+    "url": "https://www.thelist.com/2278100/woman-twin-cant-wait-meet-newborn-baby-visit-2x-more-exciting-than-expected/",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-10-06T23:00:00+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2026-10-06T23:26:23+00:00"
+   },
+   {
+    "tweet_id": "2132469911683318003",
+    "url": "https://synthid.com/image-detection",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": "2026-10-07T21:09:26+00:00"
+   },
+   {
+    "tweet_id": "2132469911683318003",
+    "url": "https://x.com/itssthyherinme",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": "2026-10-08T01:23:28+00:00"
+   },
+   {
+    "tweet_id": "2132219544894640221",
+    "url": "https://variety.com/2026/digital/news/kai-cenat-amazon-exclusive-twitch-livestreams-prime-video-1236965613/",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-12-08T14:00:00+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2026-12-08T14:00:46+00:00"
+   },
+   {
+    "tweet_id": "2132219544894640221",
+    "url": "https://kotaku.com/doomsday-cast-caps-off-kai-cenats-avengers-marathon-despite-the-streamer-dozing-off-halfway-through-2001008171",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-12-12T22:18:10+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2026-12-13T08:28:35+00:00"
+   },
+   {
+    "tweet_id": "2131662199630225778",
+    "url": "https://www.youtube.com/watch?v=yG9KMfYfgEo",
+    "note_years": [],
+    "youtube": true,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": "2025-01-04T02:16:07+00:00"
+   },
+   {
+    "tweet_id": "2131662199630225778",
+    "url": "https://www.netflixjunkie.com/hollywood-news-fact-check-did-zendaya-really-reveal-her-prenup-terms-with-tom-holland-heres-the-truth",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-08-11T00:38:58.328000+00:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2132396425170616606",
+    "url": "https://timesofindia.indiatimes.com/city/jaipur/indo-german-couple-alleges-attack-over-dog-poop-hubby-held-for-slapping-girl-in-jaipur/articleshow/92479905.cms",
+    "note_years": [
+     "2022"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2022-06-27T07:09:00+05:30",
+    "date_sources": [
+     "jsonld:datePublished",
+     "jsonld:uploadDate"
+    ],
+    "first_archived": "2022-06-27T03:12:55+00:00"
+   },
+   {
+    "tweet_id": "2132396425170616606",
+    "url": "https://www.vishvasnews.com/viral/fact-check-viral-video-of-german-woman-arguing-with-neighbors-in-jaipur-is-3-years-old/",
+    "note_years": [
+     "2022"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2025-10-07T11:19:41+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2025-10-07T11:29:53+00:00"
+   },
+   {
+    "tweet_id": "2132484470682816513",
+    "url": "https://www.snopes.com/fact-check/ice-old-lady-scooter-video/",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-01-21T08:00:06+00:00",
+    "date_sources": [
+     "jsonld:dateCreated",
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2026-01-21T16:17:25+00:00"
+   },
+   {
+    "tweet_id": "2132484470682816513",
+    "url": "https://www.youtube.com/watch?v=hriMQte9FDk",
+    "note_years": [],
+    "youtube": true,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": "2026-12-14T17:52:43+00:00"
+   },
+   {
+    "tweet_id": "2132484470682816513",
+    "url": "https://www.youtube.com/watch?v=uxcf0GfQibA",
+    "note_years": [],
+    "youtube": true,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": "2026-10-09T21:55:33+00:00"
+   },
+   {
+    "tweet_id": "2132158753663238416",
+    "url": "https://people.com/justin-timberlake-doc-trailer-teases-britney-spears-relationship-dui-arrest-12274440",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 402
+   },
+   {
+    "tweet_id": "2132158753663238416",
+    "url": "https://www.cnn.com/2026/12/11/entertainment/justin-timberlake-britney-spears-docuseries",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": "too_large"
+   },
+   {
+    "tweet_id": "2132158753663238416",
+    "url": "https://www.latimes.com/entertainment-arts/story/2026-12-11/what-justin-timberlake-doc-says-about-britney-spears-janet-jackson",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-12-12T02:27:17.225000+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article",
+     "url_path"
+    ],
+    "first_archived": "2026-12-12T07:55:11+00:00"
+   },
+   {
+    "tweet_id": "2131722791640821906",
+    "url": "https://science.nasa.gov/resource/curiositys-and-perseverances-wheels/",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2020-04-03T00:00:00-04:00",
+    "date_sources": [
+     "jsonld:dateCreated",
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2024-04-21T04:08:36+00:00"
+   },
+   {
+    "tweet_id": "2131722791640821906",
+    "url": "https://www.jpl.nasa.gov/news/nasas-perseverance-mars-rover-gets-its-wheels-and-air-brakes/",
+    "note_years": [],
+    "youtube": false,
+    "status": 403
+   },
+   {
+    "tweet_id": "2131722791640821906",
+    "url": "https://www.nasa.gov/stem-content/gaining-traction-on-mars-hands-on-activity/",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2025-08-25T13:27:19+00:00",
+    "date_sources": [
+     "meta:parsely-pub-date"
+    ],
+    "first_archived": "2025-09-10T01:57:12+00:00"
+   },
+   {
+    "tweet_id": "2132216731901022284",
+    "url": "https://www.breitbart.com/politics/2026/01/19/st-paul-man-rifle-stands-guard-after-ice-sightings/",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-01-19T18:04:41+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "jsonld:uploadDate",
+     "meta:article",
+     "meta:pubdate",
+     "url_path"
+    ],
+    "first_archived": "2026-01-20T00:11:14+00:00"
+   },
+   {
+    "tweet_id": "2132093009084973525",
+    "url": "https://synthid.com/image-detection",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": "2026-10-07T21:09:26+00:00"
+   },
+   {
+    "tweet_id": "2132093009084973525",
+    "url": "https://playvalorant.com/en-us/download/",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2024-05-31T21:28:14+00:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": "2020-06-02T11:06:31+00:00"
+   },
+   {
+    "tweet_id": "2132093009084973525",
+    "url": "https://www.merriam-webster.com/slang/larp",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-08-26T00:00:00+00:00",
+    "date_sources": [
+     "time_tag"
+    ],
+    "first_archived": "2026-10-07T20:03:07+00:00"
+   },
+   {
+    "tweet_id": "2131796912684855561",
+    "url": "https://www.youtube.com/watch?v=cDFqqvYFAtc",
+    "note_years": [
+     "2023"
+    ],
+    "youtube": true,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": "2023-02-05T22:22:36+00:00"
+   },
+   {
+    "tweet_id": "2131796912684855561",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "note_years": [
+     "2023"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": "2026-12-11T19:01:43+00:00"
+   },
+   {
+    "tweet_id": "2131518157391335424",
+    "url": "https://www.meiji.co.jp/products/brand/global/choco/en/products/poifull/detail/0002/",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2132170848996143274",
+    "url": "https://www.theonlinecitizen.com/2014/09/09/woman-defecating-outside-holland-mrt-identified-by-nea",
+    "note_years": [
+     "2014"
+    ],
+    "youtube": false,
+    "status": 403
+   },
+   {
+    "tweet_id": "2132170848996143274",
+    "url": "https://dintentdata.com/fact-check-a-decade-old-image-of-a-singaporean-woman-defecating-publicly-in-singapore-falsely-shared-as-an-indian-tiktoker-in-canada/",
+    "note_years": [
+     "2014"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2024-10-27T00:00:00+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2025-05-23T07:30:36+00:00"
+   },
+   {
+    "tweet_id": "2132170848996143274",
+    "url": "https://weekender.com.sg/miscellaneous/jump-to-conclusions-and-you-may-shame-yourself/",
+    "note_years": [
+     "2014"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2014-09-10T08:10:25+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2023-12-07T05:22:58+00:00"
+   },
+   {
+    "tweet_id": "2132430886868021719",
+    "url": "https://www.aap.com.au/factcheck/ai-tools-behind-surge-in-viral-christmas-ragebait/",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-11-20T11:00:00+00:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": "2026-12-11T17:45:29+00:00"
+   },
+   {
+    "tweet_id": "2132430886868021719",
+    "url": "https://maldita.es/malditobulo/20251231/una-mujer-con-hijab-se-queja-de-los-adornos-festivos-porque-van-contra-su-religion-y-pide-que-los-quiten/",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2025-12-31T13:41:49+01:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article",
+     "meta:date",
+     "meta:dc.date.issued"
+    ],
+    "first_archived": "2026-01-01T08:00:37+00:00"
+   },
+   {
+    "tweet_id": "2131498159230669288",
+    "url": "https://youtu.be/oOFClyMAN5g?si=L_VFsRc_uY6D1GFR",
+    "note_years": [],
+    "youtube": true,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2131498159230669288",
+    "url": "https://zelda.fandom.com/wiki/Hateno_Village",
+    "note_years": [],
+    "youtube": false,
+    "status": 403
+   },
+   {
+    "tweet_id": "2131415664426696863",
+    "url": "https://hoax-alert.leadstories.com/2026/12/fact-check-video-does-not-show-iranian-attack-in-us-in-december-2026.html",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-12-03T11:20:24-07:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2131415664426696863",
+    "url": "https://whatthefact.app/fact-checks/2026-12-04-iran-attacks-us-citizens-on-the-run-video-is-august-clip",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-12-02T00:00:00+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article",
+     "url_path"
+    ],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2131415664426696863",
+    "url": "https://international.astroawani.com/global-news/us-and-iran-exchange-attacks-lull-war-appears-over",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-09-02T11:45:21+00:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": "2026-10-10T12:19:58+00:00"
+   },
+   {
+    "tweet_id": "2131847374452441206",
+    "url": "https://dintentdata.com/fact-check-a-decade-old-image-of-a-singaporean-woman-defecating-publicly-in-singapore-falsely-shared-as-an-indian-tiktoker-in-canada/",
+    "note_years": [
+     "2014"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2024-10-27T00:00:00+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2025-05-23T07:30:36+00:00"
+   },
+   {
+    "tweet_id": "2131847374452441206",
+    "url": "https://www.stomp.sg/singapore-seen/woman-spotted-relieving-herself-holland-village-mrt-station-believed-be",
+    "note_years": [
+     "2014"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2014-08-15T00:00:00+08:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2131847374452441206",
+    "url": "https://coconuts.co/singapore/news/holland-village-mrt-pooper-issued-stern-warning/",
+    "note_years": [
+     "2014"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": "2024-09-18T21:50:52+00:00"
+   },
+   {
+    "tweet_id": "2132415300008399197",
+    "url": "https://www.facebook.com/realstrangeai/videos/lady-liberty-is-on-the-run-a-woman-dressed-as-the-statue-of-liberty-rollerblades/3243339022530690/",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2132415300008399197",
+    "url": "https://www.wired.com/story/anti-ice-videos-are-getting-the-ai-fanfic-treatment-online/",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-01-29T14:07:14.124000-05:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2026-01-29T19:26:12+00:00"
+   },
+   {
+    "tweet_id": "2132415300008399197",
+    "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-clips-of-nypd-arresting-ice-agents-are-not-real-footage.html",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-12-09T13:41:06-07:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": "2026-12-10T09:08:16+00:00"
+   },
+   {
+    "tweet_id": "2132415300008399197",
+    "url": "https://www.youtube.com/watch?v=hriMQte9FDk",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": true,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": "2026-12-14T17:52:43+00:00"
+   },
+   {
+    "tweet_id": "2131734310705123399",
+    "url": "https://en.wikipedia.org/wiki/Horten_Ho_229",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2003-01-30T13:44:49+00:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": "2005-04-24T00:16:31+00:00"
+   },
+   {
+    "tweet_id": "2131734310705123399",
+    "url": "https://airandspace.si.edu/explore/researchers/projects/horten-ho-229-v3-preservation",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2016-07-19T00:00:00+00:00",
+    "date_sources": [
+     "meta:article"
+    ],
+    "first_archived": "2024-02-23T05:35:52+00:00"
+   },
+   {
+    "tweet_id": "2130371592266138110",
+    "url": "https://www.looper.com/733039/robbie-coltranes-harry-potter-stunt-double-had-to-wear-this-creepy-mask-to-play-hagrid/",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2022-01-13T18:01:05+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2022-02-18T15:51:49+00:00"
+   },
+   {
+    "tweet_id": "2130371592266138110",
+    "url": "https://www.mylondon.news/whats-on/film-news/harry-potter-england-rugby-player-22141171",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2021-11-12T07:00:00+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2021-11-13T23:54:47+00:00"
+   },
+   {
+    "tweet_id": "2131978488731312580",
+    "url": "https://www.npr.org/2018/09/05/644629018/marco-rubio-clashes-in-capitol-with-alex-jones-i-ll-take-care-of-you-myself",
+    "note_years": [
+     "2018",
+     "2028"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2018-09-05T13:16:00-04:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "jsonld:uploadDate",
+     "meta:date",
+     "url_path"
+    ],
+    "first_archived": "2018-09-05T20:55:26+00:00"
+   },
+   {
+    "tweet_id": "2131978488731312580",
+    "url": "https://www.nbcnews.com/politics/congress/marco-rubio-hallway-confrontation-alex-jones-don-t-touch-me-n906701",
+    "note_years": [
+     "2018",
+     "2028"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2018-09-05T16:49:00+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "jsonld:uploadDate",
+     "meta:article"
+    ],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2131978488731312580",
+    "url": "https://www.jfeed.com/news-world/rubio-2028-talk-grows-after-patriot-awards-speech",
+    "note_years": [
+     "2018",
+     "2028"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-12-13T13:00:53.568000+00:00",
+    "date_sources": [
+     "jsonld:dateCreated",
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2026-12-14T01:10:23+00:00"
+   },
+   {
+    "tweet_id": "2132290338698244193",
+    "url": "https://www.boatos.org/english/do-videos-show-a-human-pyramid-being-formed-in-an-incredible-way.html",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-09-27T15:06:01+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2132290338698244193",
+    "url": "https://leadstories.com/hoax-alert/2026/10/fact-check-fake-video-shows-gymnasts-forming-very-tall-human-pyramid-in-10-seconds-it-is-ai.html",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-10-06T15:59:53-07:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": "2026-10-06T23:32:37+00:00"
+   },
+   {
+    "tweet_id": "2132290338698244193",
+    "url": "https://daysolis.com/human-pyramid-video-fake/",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-10-04T00:00:00+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2026-10-09T16:44:40+00:00"
+   },
+   {
+    "tweet_id": "2131650352004874285",
+    "url": "https://www.youtube.com/watch?v=U0JDwEQrRq0",
+    "note_years": [
+     "2025",
+     "2026"
+    ],
+    "youtube": true,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": "2025-12-13T11:46:33+00:00"
+   },
+   {
+    "tweet_id": "2131650352004874285",
+    "url": "https://www.bbc.com/news/articles/cwz0k2rrz3g3o",
+    "note_years": [
+     "2025",
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-12-11T06:49:00.167000+00:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": "2026-12-11T07:43:00+00:00"
+   },
+   {
+    "tweet_id": "2129991934798373127",
+    "url": "https://leadstories.com/hoax-alert/2022/10/fact-check-video-is-not-proof-of-apollo-11-hoax-its-lampoon-about-moon-landing-conspiracies.html",
+    "note_years": [
+     "2002",
+     "2022"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2022-10-21T11:16:25-07:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": "2022-10-21T18:24:31+00:00"
+   },
+   {
+    "tweet_id": "2131841806904213642",
+    "url": "https://asamnews.com/2022/01/14/suspect-accused-in-three-other-attacks-including-one-other-against-another-good-samaritan/",
+    "note_years": [
+     "2022"
+    ],
+    "youtube": false,
+    "status": 403
+   },
+   {
+    "tweet_id": "2131841806904213642",
+    "url": "https://abc7ny.com/homeless-assault-good-samaritan-midtown/11464264/",
+    "note_years": [
+     "2022"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2022-01-13T19:52:00+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "jsonld:uploadDate",
+     "meta:article"
+    ],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2131841806904213642",
+    "url": "https://nypost.com/2022/01/12/homeless-man-mugs-assaults-good-samaritan-who-gave-him-coat/",
+    "note_years": [
+     "2022"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2022-01-13T01:57:03+00:00",
+    "date_sources": [
+     "jsonld:dateCreated",
+     "jsonld:datePublished",
+     "jsonld:uploadDate",
+     "meta:article",
+     "meta:sailthru.date",
+     "url_path"
+    ],
+    "first_archived": "2022-01-13T02:06:14+00:00"
+   },
+   {
+    "tweet_id": "2131841806904213642",
+    "url": "https://www.yahoo.com/news/good-samaritan-nyc-covered-homeless-191345455.html",
+    "note_years": [
+     "2022"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2022-01-14T19:13:45+00:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": "2022-01-15T01:59:45+00:00"
+   },
+   {
+    "tweet_id": "2132291959309951053",
+    "url": "https://www.instagram.com/reel/Dc87AEgJ4sB/",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2132291959309951053",
+    "url": "https://www.instagram.com/reel/DeHVnYKP_f7/",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2132291959309951053",
+    "url": "https://leadstories.com/hoax-alert/2026/08/fact-check-fake-video-shows-woman-jumping-from-helicopter-to-trampoline-near-roman-colosseum.html",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-08-26T17:07:00-07:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": "2026-08-28T06:12:47+00:00"
+   },
+   {
+    "tweet_id": "2131686850762801369",
+    "url": "https://gta6.house/guides/gta-6-nudity-sex-scenes-strip-clubs",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-11-18T14:39:26.519000+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2026-11-19T22:54:24+00:00"
+   },
+   {
+    "tweet_id": "2131686850762801369",
+    "url": "https://video.twimg.com/amplify_video/2127267244908707840/vid/avc1/1080x1080/ApB0R0FFK_MVWOGk.mp4",
+    "note_years": [],
+    "youtube": false,
+    "status": "content_type_blocked"
+   },
+   {
+    "tweet_id": "2129689984294658079",
+    "url": "https://youtube.com/shorts/hinU6OUITXM?is=5bi29F2Pm2l0wu3Z",
+    "note_years": [],
+    "youtube": true,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2131768809014829056",
+    "url": "https://www.timeout.com/uk/news/taylor-swift-in-edinburgh-eras-tour-timings-dates-set-list-and-everything-you-need-to-know-052824",
+    "note_years": [
+     "2024",
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2024-06-03T06:56:00+00:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": "2024-06-02T23:47:23+00:00"
+   },
+   {
+    "tweet_id": "2131768809014829056",
+    "url": "https://wembleypark.com/documents/102/Taylor_Swift_Eras_Tour_Edinburgh_Setlist_Ultimate-WembleyPark-Guide_Taylor_Swi_a54QJwI.pdf",
+    "note_years": [
+     "2024",
+     "2026"
+    ],
+    "youtube": false,
+    "status": "content_type_blocked"
+   },
+   {
+    "tweet_id": "2131768809014829056",
+    "url": "https://murrayfieldcc.org.uk/summer-concerts-local-arrangements-2026",
+    "note_years": [
+     "2024",
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-08-24T11:00:00+00:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": "2026-06-09T04:57:52+00:00"
+   },
+   {
+    "tweet_id": "2132251906592707066",
+    "url": "https://leadstories.com/hoax-alert/2026/10/fact-check-fake-video-shows-gymnasts-forming-very-tall-human-pyramid-in-10-seconds-it-is-ai.html",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-10-06T15:59:53-07:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": "2026-10-06T23:32:37+00:00"
+   },
+   {
+    "tweet_id": "2132251906592707066",
+    "url": "https://www.boatos.org/english/do-videos-show-a-human-pyramid-being-formed-in-an-incredible-way.html",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-09-27T15:06:01+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2129486065463402683",
+    "url": "https://devfest.gdgpune.in/hackathon",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2131789863863103609",
+    "url": "https://www.snopes.com/fact-check/priest-france-slaps-baby-baptism/",
+    "note_years": [
+     "2018"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2018-07-01T03:01:37+00:00",
+    "date_sources": [
+     "jsonld:dateCreated",
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2022-01-25T19:20:13+00:00"
+   },
+   {
+    "tweet_id": "2131789863863103609",
+    "url": "https://www.independent.co.uk/news/world/europe/french-priest-slap-baby-baptism-jacques-lacroix-retires-suspended-a8413566.html",
+    "note_years": [
+     "2018"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2018-06-23T18:11:10+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article",
+     "meta:date",
+     "meta:parsely-pub-date"
+    ],
+    "first_archived": "2018-06-23T20:25:31+00:00"
+   },
+   {
+    "tweet_id": "2131789863863103609",
+    "url": "https://www.newsweek.com/video-catholic-priest-caught-violently-slapping-baby-during-baptism-stop-it-989009",
+    "note_years": [
+     "2018"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2018-06-21T15:28:02+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2018-06-23T01:29:05+00:00"
+   },
+   {
+    "tweet_id": "2131393266935296322",
+    "url": "https://arthurmunozanimation.com/",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": "2026-03-09T03:32:31+00:00"
+   },
+   {
+    "tweet_id": "2129307629629604007",
+    "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20220419-fake-subtitles-attributed-to-vladimir-putin-in-parody-viral-video",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2022-04-19T19:30:00+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "jsonld:uploadDate",
+     "meta:article"
+    ],
+    "first_archived": "2022-04-20T08:09:34+00:00"
+   },
+   {
+    "tweet_id": "2129307629629604007",
+    "url": "https://iz.ru/en/2213889/2026-12-05/what-happened-night-december-5th-main-thing",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 403
+   },
+   {
+    "tweet_id": "2131883419567329553",
+    "url": "https://www.hawaiipolice.com/07-20-20-missing-6-year-old-benjamin-benny-rapoza-update",
+    "note_years": [
+     "2012",
+     "2022"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": "2021-04-11T16:28:49+00:00"
+   },
+   {
+    "tweet_id": "2131883419567329553",
+    "url": "https://web.archive.org/web/20260422143930/https://oppressed.news/2022/03/news/child-predators/mystery-solved-the-missing-gotye-boy/",
+    "note_years": [
+     "2012",
+     "2022"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2022-03-11T05:35:56+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "jsonld:uploadDate",
+     "meta:article"
+    ],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2131883419567329553",
+    "url": "https://en.wikipedia.org/wiki/Stephen_Colbert",
+    "note_years": [
+     "2012",
+     "2022"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2003-10-05T13:09:58+00:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": "2004-06-18T02:45:12+00:00"
+   },
+   {
+    "tweet_id": "2132185001034649699",
+    "url": "https://www.slashfilm.com/1325994/star-wars-george-lucas-frustrating-rule-mark-hamill-fights/",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2023-07-04T00:00:50+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2023-07-04T01:27:32+00:00"
+   },
+   {
+    "tweet_id": "2132185001034649699",
+    "url": "https://www.huffpost.com/entry/mark-hamill-luke-return-of-the-jedi_n_5ebeccd3c5b6e0a0cbb913f2",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2020-05-15T20:31:13+00:00",
+    "date_sources": [
+     "jsonld:dateCreated",
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2020-05-15T22:51:19+00:00"
+   },
+   {
+    "tweet_id": "2131251543273779520",
+    "url": "https://www.starwars.com/news/star-wars-knights-of-the-old-republic-remake-trailer",
+    "note_years": [
+     "2003"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": "2026-12-11T04:09:13+00:00"
+   },
+   {
+    "tweet_id": "2131251543273779520",
+    "url": "https://beebom.com/star-wars-kotor-remake-official-trailer-released/",
+    "note_years": [
+     "2003"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-12-11T10:01:40+05:30",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article",
+     "meta:parsely-pub-date"
+    ],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2131251543273779520",
+    "url": "https://www.ign.com/articles/every-difference-and-similarity-we-spotted-in-star-wars-knights-of-the-old-remake-so-far",
+    "note_years": [
+     "2003"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-12-11T14:08:35.312000+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2026-12-11T20:14:07+00:00"
+   },
+   {
+    "tweet_id": "2131251543273779520",
+    "url": "https://www.behindthevoiceactors.com/video-games/Star-Wars-Knights-of-the-Old-Republic-Remake/Bastila-Shan/",
+    "note_years": [
+     "2003"
+    ],
+    "youtube": false,
+    "status": 403
+   },
+   {
+    "tweet_id": "2129233647853027465",
+    "url": "https://www.britannica.com/topic/Alhambra-fortress-Granada-Spain",
+    "note_years": [],
+    "youtube": false,
+    "status": 403
+   },
+   {
+    "tweet_id": "2129233647853027465",
+    "url": "https://en.wikipedia.org/wiki/Alhambra",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2001-08-24T21:52:28+00:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": "2004-01-22T11:44:48+00:00"
+   },
+   {
+    "tweet_id": "2129233647853027465",
+    "url": "https://www.khanacademy.org/humanities/ap-art-history/early-europe-and-colonial-americas/ap-art-islamic-world-medieval/a/the-alhambra",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": "2017-07-02T10:01:01+00:00"
+   },
+   {
+    "tweet_id": "2131610241297166418",
+    "url": "https://timesofindia.indiatimes.com/city/jaipur/indo-german-couple-alleges-attack-over-dog-poop-hubby-held-for-slapping-girl-in-jaipur/articleshow/92479905.cms",
+    "note_years": [
+     "2022"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2022-06-27T07:09:00+05:30",
+    "date_sources": [
+     "jsonld:datePublished",
+     "jsonld:uploadDate"
+    ],
+    "first_archived": "2022-06-27T03:12:55+00:00"
+   },
+   {
+    "tweet_id": "2131610241297166418",
+    "url": "https://www.vishvasnews.com/viral/fact-check-viral-video-of-german-woman-arguing-with-neighbors-in-jaipur-is-3-years-old/",
+    "note_years": [
+     "2022"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2025-10-07T11:19:41+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2025-10-07T11:29:53+00:00"
+   },
+   {
+    "tweet_id": "2132165154225725819",
+    "url": "https://www.aap.com.au/factcheck/ai-tools-behind-surge-in-viral-christmas-ragebait/",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-11-20T11:00:00+00:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": "2026-12-11T17:45:29+00:00"
+   },
+   {
+    "tweet_id": "2132165154225725819",
+    "url": "https://www.newtral.es/mujer-velo-navidad/20251217/",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2025-12-17T00:00:00+00:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": "2025-12-17T15:44:59+00:00"
+   },
+   {
+    "tweet_id": "2132165154225725819",
+    "url": "https://leadstories.com/hoax-alert/2026/05/fact-check-fake-quote-muslim-man-saying-christians-youre-no-longer-allowed-say-merry-christmas.html",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-05-29T16:52:20-07:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": "2026-05-31T06:15:18+00:00"
+   },
+   {
+    "tweet_id": "2131406529316405659",
+    "url": "https://www.ignboards.com/threads/why-are-there-no-children-in-gta-6.457370938/",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-12-09T14:27:15-08:00",
+    "date_sources": [
+     "time_tag"
+    ],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2131406529316405659",
+    "url": "https://thedispatch.com/article/fact-checking-an-alleged-tweet-by-right-wing-pundit-matt-walsh/",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2022-12-09T19:30:43+00:00",
+    "date_sources": [
+     "jsonld:dateCreated",
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2022-12-09T19:30:44+00:00"
+   },
+   {
+    "tweet_id": "2131406529316405659",
+    "url": "https://www.ign.com/articles/wait-is-that-a-kid-in-gta-6",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2025-05-14T10:49:15.056000+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2025-05-14T11:41:45+00:00"
+   },
+   {
+    "tweet_id": "2129140043620999676",
+    "url": "https://www.indiatoday.in/trending-news/story/foreigner-ends-over-100-years-of-bonded-labour-nightmare-for-pakistani-family-pays-debt-2913771-2026-05-19",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-05-19T09:39:35+05:30",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article",
+     "meta:publish-date"
+    ],
+    "first_archived": "2026-05-19T04:15:28+00:00"
+   },
+   {
+    "tweet_id": "2129140043620999676",
+    "url": "https://www.foxnews.com/world/americans-travel-pakistan-free-christians-trapped-modern-day-slavery-gods-hand.amp",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-06-07T11:30:39-04:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "jsonld:uploadDate"
+    ],
+    "first_archived": "2026-06-07T23:08:20+00:00"
+   },
+   {
+    "tweet_id": "2131702679621484785",
+    "url": "https://theaviationist.com/2026/01/19/denmark-retires-its-f-16-fleet/",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-01-19T22:03:56+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article",
+     "url_path"
+    ],
+    "first_archived": "2026-01-19T22:09:00+00:00"
+   },
+   {
+    "tweet_id": "2132048182834290958",
+    "url": "https://openai.com/verify",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": "2026-05-19T17:42:45+00:00"
+   },
+   {
+    "tweet_id": "2132048182834290958",
+    "url": "https://openai.com/index/advancing-content-provenance/",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-12-18T11:30:00+00:00",
+    "date_sources": [
+     "time_tag"
+    ],
+    "first_archived": "2026-05-19T18:02:26+00:00"
+   },
+   {
+    "tweet_id": "2131251989442965973",
+    "url": "https://vulkk.com/2026/12/11/darth-revan-and-bastila-shan-return-in-the-first-star-wars-kotor-remake-trailer/",
+    "note_years": [
+     "2026",
+     "2027"
+    ],
+    "youtube": false,
+    "status": 403
+   },
+   {
+    "tweet_id": "2131251989442965973",
+    "url": "https://starwars.fandom.com/wiki/Revan/Legends",
+    "note_years": [
+     "2026",
+     "2027"
+    ],
+    "youtube": false,
+    "status": 403
+   },
+   {
+    "tweet_id": "2131251989442965973",
+    "url": "https://www.videogameschronicle.com/news/star-wars-knights-of-the-old-republic-remake-trailer-confirms-2027-release-xbox-game-pass-on-day-one/",
+    "note_years": [
+     "2026",
+     "2027"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-12-11T04:02:53+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2026-12-11T15:58:58+00:00"
+   },
+   {
+    "tweet_id": "2128330857496944942",
+    "url": "https://x.com/TheNFLDrop",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": "2026-03-04T13:31:08+00:00"
+   },
+   {
+    "tweet_id": "2131789889628934576",
+    "url": "https://www.theguardian.com/world/2023/jul/09/france-bans-fireworks-during-bastille-day-over-fears-of-riots",
+    "note_years": [
+     "2023"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2023-07-09T17:01:50+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2131877260336779564",
+    "url": "https://www.youtube.com/watch?v=a_GiFiHXJ6g",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": true,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": "2026-09-21T09:31:30+00:00"
+   },
+   {
+    "tweet_id": "2131877260336779564",
+    "url": "https://on.substack.com/p/model-behavior-rick-rubin",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-10-22T17:02:28+00:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": "2026-10-22T19:45:52+00:00"
+   },
+   {
+    "tweet_id": "2131877260336779564",
+    "url": "https://www.businessinsider.com/def-jam-rick-rubin-ai-art-creativity-prompt-ideation-2026-9",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-09-22T04:45:17.695000+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:datepublished"
+    ],
+    "first_archived": "2026-09-22T05:41:10+00:00"
+   },
+   {
+    "tweet_id": "2131035741119717425",
+    "url": "https://en.wikipedia.org/wiki/Women_and_video_games",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2005-10-06T21:57:12+00:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": "2012-02-11T00:20:40+00:00"
+   },
+   {
+    "tweet_id": "2131035741119717425",
+    "url": "https://www.theesa.com/resources/the-global-power-of-play-report/",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2025-09-08T01:02:20+00:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": "2025-10-08T09:29:34+00:00"
+   },
+   {
+    "tweet_id": "2131035741119717425",
+    "url": "https://www.theesa.com/resources/essential-facts-about-the-us-video-game-industry/2026-data/",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-06-03T03:34:28+00:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": "2026-06-03T12:06:55+00:00"
+   },
+   {
+    "tweet_id": "2131035741119717425",
+    "url": "https://gulfnews.com/entertainment/whats-the-girls-version-of-gta-6-its-gta-6-gamers-are-sick-and-tired-of-the-question-1.500752957",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-11-19T07:36:44+04:00",
+    "date_sources": [
+     "jsonld:dateCreated",
+     "jsonld:datePublished"
+    ],
+    "first_archived": "2026-11-19T05:00:29+00:00"
+   },
+   {
+    "tweet_id": "2131035741119717425",
+    "url": "https://awis.org/resource/game-changers-the-rise-of-women-in-the-video-game-industry/",
+    "note_years": [
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2025-12-19T13:00:41+00:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2128041530564977102",
+    "url": "https://www.arabnews.pk/pakistan/special-flight-carrying-first-batch-of-pakistani-students-from-bishkek-arrives-in-lahore-2512866",
+    "note_years": [
+     "2024",
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2024-05-19T04:06:47+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "jsonld:uploadDate",
+     "meta:article"
+    ],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2128041530564977102",
+    "url": "https://www.dawn.com/news/1834250",
+    "note_years": [
+     "2024",
+     "2026"
+    ],
+    "youtube": false,
+    "status": 403
+   },
+   {
+    "tweet_id": "2128041530564977102",
+    "url": "https://propakistani.pk/2026/12/01/over-30-turkish-universities-to-showcase-admission-and-scholarship-options-in-pakistan/",
+    "note_years": [
+     "2024",
+     "2026"
+    ],
+    "youtube": false,
+    "status": 403
+   },
+   {
+    "tweet_id": "2131708358553944073",
+    "url": "https://patch.com/illinois/aurora/police-release-dashcam-footage-arrest-shown-4-second-video",
+    "note_years": [
+     "2020"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2020-08-10T22:37:48+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2020-12-22T02:32:10+00:00"
+   },
+   {
+    "tweet_id": "2131708358553944073",
+    "url": "https://www.fox32chicago.com/news/aurora-police-release-video-of-officer-pulling-woman-from-car-in-traffic-stop",
+    "note_years": [
+     "2020"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2020-08-10T10:52:29-05:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:dc.date",
+     "meta:dcterms.created"
+    ],
+    "first_archived": "2020-08-12T14:10:17+00:00"
+   },
+   {
+    "tweet_id": "2131820881924292925",
+    "url": "https://www.instagram.com/reel/De9tY9fpFYm/",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2131820881924292925",
+    "url": "https://www.youtube.com/watch?v=XfS6SHxgGp0",
+    "note_years": [],
+    "youtube": true,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2131820881924292925",
+    "url": "https://www.youtube.com/watch?v=wMUALzXhI5I",
+    "note_years": [],
+    "youtube": true,
+    "status": 200,
+    "published": null,
+    "date_sources": [],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2130798136880967749",
+    "url": "https://gamerant.com/gta-6-all-casino-locations-gambling/",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-12-04T15:53:12+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article"
+    ],
+    "first_archived": "2026-12-06T23:38:40+00:00"
+   },
+   {
+    "tweet_id": "2130798136880967749",
+    "url": "https://beebom.com/gta-6-icons-meters-meanings-explained/",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-10-02T13:08:40+05:30",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article",
+     "meta:parsely-pub-date"
+    ],
+    "first_archived": "2026-10-02T08:35:46+00:00"
+   },
+   {
+    "tweet_id": "2130798136880967749",
+    "url": "https://beebom.com/gta-6-god-mode-invincibility/",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-12-09T22:40:29+05:30",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article",
+     "meta:parsely-pub-date"
+    ],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2127955822785523721",
+    "url": "https://businessinsider.com.pl/wiadomosci/tu-byly-bomby-jadrowe-obejrzelismy-tajny-magazyn/yddl5rt",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-02-21T06:00:00+01:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": "2026-02-21T05:43:09+00:00"
+   },
+   {
+    "tweet_id": "2127955822785523721",
+    "url": "https://www.dogrulukpayi.com/dogruluk-kontrolu/video-rusya-nin-paylastigi-nukleer-bomba-goruntulerini-mi-gosteriyor-55",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-10-23T13:24:50+03:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": null
+   },
+   {
+    "tweet_id": "2127955822785523721",
+    "url": "https://www.nationalgeographic.com/culture/article/archaeology-reveals-cold-war-nuclear-bunkers-poland",
+    "note_years": [],
+    "youtube": false,
+    "status": 200,
+    "published": "2019-01-21T15:00:12+00:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": "2021-04-28T23:19:29+00:00"
+   },
+   {
+    "tweet_id": "2131586089114611881",
+    "url": "https://www.latimes.com/california/story/2026-06-15/new-investigation-into-pasadena-cop-on-cop-horseplay-shooting-chief-says",
+    "note_years": [
+     "2025",
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-06-16T03:30:44.612000+00:00",
+    "date_sources": [
+     "jsonld:datePublished",
+     "meta:article",
+     "url_path"
+    ],
+    "first_archived": "2026-06-16T15:24:07+00:00"
+   },
+   {
+    "tweet_id": "2131586089114611881",
+    "url": "https://www.cbsnews.com/losangeles/news/video-pasadena-police-horseplay-not-tolerated-accidental-shooting/",
+    "note_years": [
+     "2025",
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-06-11T13:26:00-07:00",
+    "date_sources": [
+     "jsonld:datePublished"
+    ],
+    "first_archived": "2026-08-08T09:43:53+00:00"
+   },
+   {
+    "tweet_id": "2131586089114611881",
+    "url": "https://pasadenanow.com/main/pasadena-releases-video-of-officer-involved-shooting-caused-by-firearms-horseplay",
+    "note_years": [
+     "2025",
+     "2026"
+    ],
+    "youtube": false,
+    "status": 200,
+    "published": "2026-12-18T00:00:00+00:00",
+    "date_sources": [
+     "time_tag"
+    ],
+    "first_archived": "2026-06-11T22:29:09+00:00"
+   }
+  ]
+ },
+ "c2_note_checks": {
+  "notes": {
+   "CURRENTLY_RATED_HELPFUL": 19060,
+   "CURRENTLY_RATED_NOT_HELPFUL": 1209
+  },
+  "fired": {
+   "CURRENTLY_RATED_HELPFUL": {
+    "passes_all_but_verdict_words": {
+     "count": 17268,
+     "rate": 0.906
+    },
+    "opinion_word": {
+     "count": 401,
+     "rate": 0.021
+    },
+    "verdict_word": {
+     "count": 3385,
+     "rate": 0.178
+    },
+    "emoji": {
+     "count": 282,
+     "rate": 0.015
+    },
+    "second_person": {
+     "count": 609,
+     "rate": 0.032
+    },
+    "no_url": {
+     "count": 123,
+     "rate": 0.006
+    },
+    "exclamation": {
+     "count": 571,
+     "rate": 0.03
+    }
+   },
+   "CURRENTLY_RATED_NOT_HELPFUL": {
+    "passes_all_but_verdict_words": {
+     "count": 1072,
+     "rate": 0.887
+    },
+    "second_person": {
+     "count": 51,
+     "rate": 0.042
+    },
+    "opinion_word": {
+     "count": 48,
+     "rate": 0.04
+    },
+    "no_url": {
+     "count": 30,
+     "rate": 0.025
+    },
+    "verdict_word": {
+     "count": 147,
+     "rate": 0.122
+    },
+    "exclamation": {
+     "count": 11,
+     "rate": 0.009
+    },
+    "emoji": {
+     "count": 9,
+     "rate": 0.007
+    }
+   }
+  },
+  "opinion_word_hits": {
+   "CURRENTLY_RATED_NOT_HELPFUL": {
+    "clearly": 204,
+    "obviously": 33,
+    "stupid": 12,
+    "unfortunately": 6,
+    "agenda": 6,
+    "absurd": 4,
+    "of course": 4,
+    "deceptive": 4,
+    "blatant": 3,
+    "ridiculous": 3
+   },
+   "CURRENTLY_RATED_HELPFUL": {
+    "clearly": 284,
+    "obviously": 32,
+    "deceptive": 15,
+    "nonsense": 11,
+    "bot": 7,
+    "unfortunately": 6,
+    "evil": 6,
+    "bizarre": 5,
+    "blatant": 5,
+    "crazy": 5
+   },
+   "NEEDS_MORE_RATINGS": {
+    "clearly": 5243,
+    "obviously": 814,
+    "deceptive": 139,
+    "bot": 104,
+    "stupid": 95,
+    "of course": 85,
+    "agenda": 75,
+    "nonsense": 71,
+    "blatant": 71,
+    "ridiculous": 63
+   },
+   "UNKNOWN": {
+    "clearly": 333,
+    "obviously": 69,
+    "bot": 15,
+    "deceptive": 14,
+    "agenda": 12,
+    "absurd": 11,
+    "stupid": 10,
+    "shocking": 9,
+    "bizarre": 9,
+    "unfortunately": 5
+   }
+  }
+ },
+ "c3_hash_thresholds": {
+  "images": 202,
+  "impostor_pairs": 19949,
+  "closest_impostor_distances": [
+   [
+    10,
+    17
+   ],
+   [
+    12,
+    26
+   ],
+   [
+    12,
+    31
+   ],
+   [
+    14,
+    10
+   ],
+   [
+    14,
+    15
+   ],
+   [
+    14,
+    15
+   ],
+   [
+    14,
+    15
+   ],
+   [
+    14,
+    15
+   ],
+   [
+    14,
+    15
+   ],
+   [
+    14,
+    16
+   ]
+  ],
+  "table": [
+   {
+    "phash_max": 2,
+    "dhash_max": 10,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.074,
+    "letterbox": 0.985,
+    "caption_bar": 0.144,
+    "screenshot_frame": 0.995,
+    "mirror": 0.0,
+    "false_matches": 0,
+    "false_match_rate": 0.0
+   },
+   {
+    "phash_max": 2,
+    "dhash_max": 12,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.074,
+    "letterbox": 0.985,
+    "caption_bar": 0.144,
+    "screenshot_frame": 0.995,
+    "mirror": 0.0,
+    "false_matches": 0,
+    "false_match_rate": 0.0
+   },
+   {
+    "phash_max": 2,
+    "dhash_max": 14,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.074,
+    "letterbox": 0.985,
+    "caption_bar": 0.144,
+    "screenshot_frame": 0.995,
+    "mirror": 0.0,
+    "false_matches": 0,
+    "false_match_rate": 0.0
+   },
+   {
+    "phash_max": 2,
+    "dhash_max": 16,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.074,
+    "letterbox": 0.985,
+    "caption_bar": 0.144,
+    "screenshot_frame": 0.995,
+    "mirror": 0.0,
+    "false_matches": 0,
+    "false_match_rate": 0.0
+   },
+   {
+    "phash_max": 2,
+    "dhash_max": 64,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.074,
+    "letterbox": 0.985,
+    "caption_bar": 0.144,
+    "screenshot_frame": 0.995,
+    "mirror": 0.0,
+    "false_matches": 0,
+    "false_match_rate": 0.0
+   },
+   {
+    "phash_max": 4,
+    "dhash_max": 10,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.094,
+    "letterbox": 0.985,
+    "caption_bar": 0.302,
+    "screenshot_frame": 0.995,
+    "mirror": 0.0,
+    "false_matches": 0,
+    "false_match_rate": 0.0
+   },
+   {
+    "phash_max": 4,
+    "dhash_max": 12,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.099,
+    "letterbox": 0.985,
+    "caption_bar": 0.302,
+    "screenshot_frame": 0.995,
+    "mirror": 0.0,
+    "false_matches": 0,
+    "false_match_rate": 0.0
+   },
+   {
+    "phash_max": 4,
+    "dhash_max": 14,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.099,
+    "letterbox": 0.985,
+    "caption_bar": 0.302,
+    "screenshot_frame": 0.995,
+    "mirror": 0.0,
+    "false_matches": 0,
+    "false_match_rate": 0.0
+   },
+   {
+    "phash_max": 4,
+    "dhash_max": 16,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.099,
+    "letterbox": 0.985,
+    "caption_bar": 0.302,
+    "screenshot_frame": 0.995,
+    "mirror": 0.0,
+    "false_matches": 0,
+    "false_match_rate": 0.0
+   },
+   {
+    "phash_max": 4,
+    "dhash_max": 64,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.099,
+    "letterbox": 0.985,
+    "caption_bar": 0.302,
+    "screenshot_frame": 0.995,
+    "mirror": 0.0,
+    "false_matches": 0,
+    "false_match_rate": 0.0
+   },
+   {
+    "phash_max": 6,
+    "dhash_max": 10,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.193,
+    "letterbox": 0.99,
+    "caption_bar": 0.525,
+    "screenshot_frame": 0.995,
+    "mirror": 0.0,
+    "false_matches": 0,
+    "false_match_rate": 0.0
+   },
+   {
+    "phash_max": 6,
+    "dhash_max": 12,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.208,
+    "letterbox": 0.99,
+    "caption_bar": 0.53,
+    "screenshot_frame": 0.995,
+    "mirror": 0.0,
+    "false_matches": 0,
+    "false_match_rate": 0.0
+   },
+   {
+    "phash_max": 6,
+    "dhash_max": 14,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.248,
+    "letterbox": 1.0,
+    "caption_bar": 0.53,
+    "screenshot_frame": 0.995,
+    "mirror": 0.0,
+    "false_matches": 0,
+    "false_match_rate": 0.0
+   },
+   {
+    "phash_max": 6,
+    "dhash_max": 16,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.257,
+    "letterbox": 1.0,
+    "caption_bar": 0.53,
+    "screenshot_frame": 0.995,
+    "mirror": 0.0,
+    "false_matches": 0,
+    "false_match_rate": 0.0
+   },
+   {
+    "phash_max": 6,
+    "dhash_max": 64,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.267,
+    "letterbox": 1.0,
+    "caption_bar": 0.53,
+    "screenshot_frame": 0.995,
+    "mirror": 0.0,
+    "false_matches": 0,
+    "false_match_rate": 0.0
+   },
+   {
+    "phash_max": 8,
+    "dhash_max": 10,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.411,
+    "letterbox": 0.99,
+    "caption_bar": 0.787,
+    "screenshot_frame": 0.995,
+    "mirror": 0.0,
+    "false_matches": 0,
+    "false_match_rate": 0.0
+   },
+   {
+    "phash_max": 8,
+    "dhash_max": 12,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.485,
+    "letterbox": 0.99,
+    "caption_bar": 0.792,
+    "screenshot_frame": 1.0,
+    "mirror": 0.0,
+    "false_matches": 0,
+    "false_match_rate": 0.0
+   },
+   {
+    "phash_max": 8,
+    "dhash_max": 14,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.55,
+    "letterbox": 1.0,
+    "caption_bar": 0.792,
+    "screenshot_frame": 1.0,
+    "mirror": 0.0,
+    "false_matches": 0,
+    "false_match_rate": 0.0
+   },
+   {
+    "phash_max": 8,
+    "dhash_max": 16,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.564,
+    "letterbox": 1.0,
+    "caption_bar": 0.792,
+    "screenshot_frame": 1.0,
+    "mirror": 0.0,
+    "false_matches": 0,
+    "false_match_rate": 0.0
+   },
+   {
+    "phash_max": 8,
+    "dhash_max": 64,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.584,
+    "letterbox": 1.0,
+    "caption_bar": 0.792,
+    "screenshot_frame": 1.0,
+    "mirror": 0.0,
+    "false_matches": 0,
+    "false_match_rate": 0.0
+   },
+   {
+    "phash_max": 10,
+    "dhash_max": 10,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.554,
+    "letterbox": 0.99,
+    "caption_bar": 0.931,
+    "screenshot_frame": 0.995,
+    "mirror": 0.0,
+    "false_matches": 0,
+    "false_match_rate": 0.0
+   },
+   {
+    "phash_max": 10,
+    "dhash_max": 12,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.688,
+    "letterbox": 0.99,
+    "caption_bar": 0.946,
+    "screenshot_frame": 1.0,
+    "mirror": 0.0,
+    "false_matches": 0,
+    "false_match_rate": 0.0
+   },
+   {
+    "phash_max": 10,
+    "dhash_max": 14,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.782,
+    "letterbox": 1.0,
+    "caption_bar": 0.946,
+    "screenshot_frame": 1.0,
+    "mirror": 0.0,
+    "false_matches": 0,
+    "false_match_rate": 0.0
+   },
+   {
+    "phash_max": 10,
+    "dhash_max": 16,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.797,
+    "letterbox": 1.0,
+    "caption_bar": 0.946,
+    "screenshot_frame": 1.0,
+    "mirror": 0.0,
+    "false_matches": 0,
+    "false_match_rate": 0.0
+   },
+   {
+    "phash_max": 10,
+    "dhash_max": 64,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.817,
+    "letterbox": 1.0,
+    "caption_bar": 0.946,
+    "screenshot_frame": 1.0,
+    "mirror": 0.0,
+    "false_matches": 1,
+    "false_match_rate": 5e-05
+   },
+   {
+    "phash_max": 12,
+    "dhash_max": 10,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.634,
+    "letterbox": 0.99,
+    "caption_bar": 0.955,
+    "screenshot_frame": 0.995,
+    "mirror": 0.0,
+    "false_matches": 0,
+    "false_match_rate": 0.0
+   },
+   {
+    "phash_max": 12,
+    "dhash_max": 12,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.792,
+    "letterbox": 0.99,
+    "caption_bar": 0.97,
+    "screenshot_frame": 1.0,
+    "mirror": 0.0,
+    "false_matches": 0,
+    "false_match_rate": 0.0
+   },
+   {
+    "phash_max": 12,
+    "dhash_max": 14,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.886,
+    "letterbox": 1.0,
+    "caption_bar": 0.97,
+    "screenshot_frame": 1.0,
+    "mirror": 0.0,
+    "false_matches": 0,
+    "false_match_rate": 0.0
+   },
+   {
+    "phash_max": 12,
+    "dhash_max": 16,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.911,
+    "letterbox": 1.0,
+    "caption_bar": 0.97,
+    "screenshot_frame": 1.0,
+    "mirror": 0.0,
+    "false_matches": 0,
+    "false_match_rate": 0.0
+   },
+   {
+    "phash_max": 12,
+    "dhash_max": 64,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.946,
+    "letterbox": 1.0,
+    "caption_bar": 0.97,
+    "screenshot_frame": 1.0,
+    "mirror": 0.0,
+    "false_matches": 3,
+    "false_match_rate": 0.00015
+   },
+   {
+    "phash_max": 14,
+    "dhash_max": 10,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.653,
+    "letterbox": 0.99,
+    "caption_bar": 0.98,
+    "screenshot_frame": 0.995,
+    "mirror": 0.0,
+    "false_matches": 1,
+    "false_match_rate": 5e-05
+   },
+   {
+    "phash_max": 14,
+    "dhash_max": 12,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.812,
+    "letterbox": 0.99,
+    "caption_bar": 0.995,
+    "screenshot_frame": 1.0,
+    "mirror": 0.0,
+    "false_matches": 1,
+    "false_match_rate": 5e-05
+   },
+   {
+    "phash_max": 14,
+    "dhash_max": 14,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.921,
+    "letterbox": 1.0,
+    "caption_bar": 0.995,
+    "screenshot_frame": 1.0,
+    "mirror": 0.0,
+    "false_matches": 1,
+    "false_match_rate": 5e-05
+   },
+   {
+    "phash_max": 14,
+    "dhash_max": 16,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.946,
+    "letterbox": 1.0,
+    "caption_bar": 0.995,
+    "screenshot_frame": 1.0,
+    "mirror": 0.0,
+    "false_matches": 9,
+    "false_match_rate": 0.00045
+   },
+   {
+    "phash_max": 14,
+    "dhash_max": 64,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.98,
+    "letterbox": 1.0,
+    "caption_bar": 0.995,
+    "screenshot_frame": 1.0,
+    "mirror": 0.0,
+    "false_matches": 16,
+    "false_match_rate": 0.0008
+   },
+   {
+    "phash_max": 16,
+    "dhash_max": 10,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.663,
+    "letterbox": 0.99,
+    "caption_bar": 0.985,
+    "screenshot_frame": 0.995,
+    "mirror": 0.0,
+    "false_matches": 1,
+    "false_match_rate": 5e-05
+   },
+   {
+    "phash_max": 16,
+    "dhash_max": 12,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.822,
+    "letterbox": 0.99,
+    "caption_bar": 1.0,
+    "screenshot_frame": 1.0,
+    "mirror": 0.0,
+    "false_matches": 1,
+    "false_match_rate": 5e-05
+   },
+   {
+    "phash_max": 16,
+    "dhash_max": 14,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.931,
+    "letterbox": 1.0,
+    "caption_bar": 1.0,
+    "screenshot_frame": 1.0,
+    "mirror": 0.0,
+    "false_matches": 1,
+    "false_match_rate": 5e-05
+   },
+   {
+    "phash_max": 16,
+    "dhash_max": 16,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.96,
+    "letterbox": 1.0,
+    "caption_bar": 1.0,
+    "screenshot_frame": 1.0,
+    "mirror": 0.0,
+    "false_matches": 10,
+    "false_match_rate": 0.0005
+   },
+   {
+    "phash_max": 16,
+    "dhash_max": 64,
+    "resize_50": 1.0,
+    "jpeg_q35": 1.0,
+    "resize_jpeg": 1.0,
+    "crop_88": 0.995,
+    "letterbox": 1.0,
+    "caption_bar": 1.0,
+    "screenshot_frame": 1.0,
+    "mirror": 0.0,
+    "false_matches": 39,
+    "false_match_rate": 0.00195
+   }
+  ],
+  "skipped_uninformative": 2
+ }
+}

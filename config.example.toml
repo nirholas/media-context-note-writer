@@ -1,0 +1,53 @@
+# Media Context Note Writer configuration. Copy to a private path, e.g.
+#   install -m 600 config.example.toml ~/.config/media-context-note-writer/config.toml
+# Secrets never go in this file: see deploy/keys.env.example.
+
+[writer]
+# Relative paths resolve against THIS FILE's directory. For a deployment set absolute,
+# writable paths that `mcnw kill` and the service both see:
+#   systemd (deploy/mcnw.service): state_dir = "/opt/mcnw/var", kill_switch_file = "/opt/mcnw/var/KILL"
+#   Docker (Dockerfile):          state_dir = "/home/writer/var", kill_switch_file = "/home/writer/var/KILL"
+state_dir = "var"                 # SQLite state
+languages = ["en"]                # v1 writes English notes only
+max_posts_per_run = 10
+poll_interval_s = 900
+feed_size = "small"               # larger feeds need a high-performing writer
+kill_switch_file = "var/KILL"
+
+[submission]
+# dry_run (default): never calls POST /2/notes.
+# test: POST with test_mode=true (scored by the evaluator, never shown). Needed for admission.
+# live: POST with test_mode=false (shown to raters).
+# test and live also need MCNW_SUBMIT_ACK set to the exact phrase printed by `mcnw doctor`,
+# and this file must be owned by the writer's user and not writable by group/others.
+mode = "dry_run"
+min_claim_opinion_score = 0.5
+
+[budget]
+daily_usd_cap = 5.0
+max_usd_per_post = 0.75
+
+[grok]
+model = "grok-4.3"
+verifier_model = "grok-4.20-0309-reasoning"
+max_search_tool_calls = 12        # used for the pre-call cost estimate
+
+[media]
+max_image_bytes = 15728640
+max_video_bytes = 62914560
+max_video_seconds = 600
+keyframes = 8
+ocr = true
+
+[gate]
+phash_exact = 4
+phash_near = 10
+dhash_near = 14
+min_gap_days = 180
+min_independent_sources = 2
+min_confidence = 0.85
+max_sources_checked = 8
+allow_contradictions = ["time", "place", "fiction", "ai_generated"]
+
+[reverse_image]
+provider = "none"                 # "tineye" needs TINEYE_API_KEY (owner action)

@@ -1,0 +1,63 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "media-context-note-writer"
+version = "0.1.0"
+description = "Specialist Community Notes AI Note Writer for recycled and miscaptioned media. Dry-run by default."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+authors = [{ name = "nirholas" }]
+dependencies = [
+  "requests>=2.32.4",
+  "requests-oauthlib>=2.0.0",
+  "pydantic>=2.9",
+  "Pillow>=11.3.0",
+  "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3",
+  "pytest-cov>=5.0",
+  "ruff>=0.8",
+  "mypy>=1.13",
+  "types-requests>=2.32",
+  "pip-audit>=2.7",
+]
+
+[project.scripts]
+mcnw = "mcnw.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mcnw"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S", "BLE", "C4", "SIM", "RUF", "PTH", "N"]
+ignore = ["S101", "S603", "S607", "RUF001", "RUF002", "RUF003", "N818"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S", "PTH", "N802", "E501"]
+"src/mcnw/grok/prompts.py" = ["E501"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+packages = ["mcnw"]
+mypy_path = "src"
+
+[[tool.mypy.overrides]]
+module = ["requests_oauthlib.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = ["network: needs internet (skipped in CI by default)"]

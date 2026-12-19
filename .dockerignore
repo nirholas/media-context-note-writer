@@ -1,0 +1,11 @@
+.venv
+.git
+var
+eval/fixtures
+eval/private
+eval/cache
+**/__pycache__
+.mypy_cache
+.ruff_cache
+.pytest_cache
+*.env

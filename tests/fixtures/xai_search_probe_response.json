@@ -1,0 +1,191 @@
+{
+ "id": "ea96244a-4db4-9486-a0db-6b6435788db6",
+ "model": "grok-4.3",
+ "object": "response",
+ "status": "completed",
+ "output": [
+  {
+   "id": "rs_ea96244a-4db4-9486-a0db-6b6435788db6",
+   "summary": [],
+   "type": "reasoning",
+   "status": "completed",
+   "encrypted_content": "<removed>"
+  },
+  {
+   "id": "ws_ea96244a-4db4-9486-a0db-6b6435788db6_call-ed24096d-b234-436b-b0bd-cd10dd06f5d9-0",
+   "type": "web_search_call",
+   "status": "completed",
+   "action": {
+    "type": "search",
+    "query": "1980 eruption of Mount St. Helens site:usgs.gov",
+    "sources": [
+     {
+      "type": "url",
+      "url": "https://www.usgs.gov/volcanoes/mount-st.-helens/science/science-topics/eruption-history-0"
+     },
+     {
+      "type": "url",
+      "url": "https://pubs.usgs.gov/gip/msh/subsequent.html"
+     },
+     {
+      "type": "url",
+      "url": "https://www.usgs.gov/media/images/eruption-column-may-18-1980-mount-st-helens-eruption"
+     }
+    ]
+   }
+  },
+  {
+   "call_id": "xs_call-ed24096d-b234-436b-b0bd-cd10dd06f5d9-1",
+   "input": "{\"query\":\"\\\"Mount St. Helens\\\" eruption until:2020-01-01\",\"limit\":\"3\",\"mode\":\"Latest\"}",
+   "name": "x_keyword_search",
+   "type": "custom_tool_call",
+   "id": "ctc_ea96244a-4db4-9486-a0db-6b6435788db6_call-ed24096d-b234-436b-b0bd-cd10dd06f5d9-1",
+   "status": "completed"
+  },
+  {
+   "id": "tco_ea96244a-4db4-9486-a0db-6b6435788db6_call-ed24096d-b234-436b-b0bd-cd10dd06f5d9-0",
+   "summary": [],
+   "type": "reasoning",
+   "status": "completed",
+   "encrypted_content": "<removed>"
+  },
+  {
+   "id": "tco_ea96244a-4db4-9486-a0db-6b6435788db6_call-ed24096d-b234-436b-b0bd-cd10dd06f5d9-1",
+   "summary": [],
+   "type": "reasoning",
+   "status": "completed",
+   "encrypted_content": "<removed>"
+  },
+  {
+   "id": "rs_ea96244a-4db4-9486-a0db-6b6435788db6",
+   "summary": [],
+   "type": "reasoning",
+   "status": "completed",
+   "encrypted_content": "<removed>"
+  },
+  {
+   "content": [
+    {
+     "type": "output_text",
+     "text": "{\n  \"answer\": \"Webpage: USGS Eruption History of Mount St. Helens. X post: Historical photo of the 1980 eruption posted in 2019.\",\n  \"urls\": [\"https://www.usgs.gov/volcanoes/mount-st.-helens/science/science-topics/eruption-history-0\", \"https://x.com/HistorySlide/status/1210759093666766854\"]\n}",
+     "logprobs": [],
+     "annotations": [
+      {
+       "type": "url_citation",
+       "url": "https://pubs.usgs.gov/gip/msh/subsequent.html",
+       "start_index": 0,
+       "end_index": 0,
+       "title": "https://pubs.usgs.gov/gip/msh/subsequent.html"
+      },
+      {
+       "type": "url_citation",
+       "url": "https://www.usgs.gov/media/images/eruption-column-may-18-1980-mount-st-helens-eruption",
+       "start_index": 0,
+       "end_index": 0,
+       "title": "https://www.usgs.gov/media/images/eruption-column-may-18-1980-mount-st-helens-eruption"
+      },
+      {
+       "type": "url_citation",
+       "url": "https://www.usgs.gov/volcanoes/mount-st.-helens/science/science-topics/eruption-history-0",
+       "start_index": 0,
+       "end_index": 0,
+       "title": "https://www.usgs.gov/volcanoes/mount-st.-helens/science/science-topics/eruption-history-0"
+      },
+      {
+       "type": "url_citation",
+       "url": "https://x.com/i/status/1210635525129953286",
+       "start_index": 0,
+       "end_index": 0,
+       "title": "https://x.com/i/status/1210635525129953286"
+      },
+      {
+       "type": "url_citation",
+       "url": "https://x.com/i/status/1210759093666766854",
+       "start_index": 0,
+       "end_index": 0,
+       "title": "https://x.com/i/status/1210759093666766854"
+      },
+      {
+       "type": "url_citation",
+       "url": "https://x.com/i/status/1212546695034093568",
+       "start_index": 0,
+       "end_index": 0,
+       "title": "https://x.com/i/status/1212546695034093568"
+      }
+     ]
+    }
+   ],
+   "id": "msg_ea96244a-4db4-9486-a0db-6b6435788db6",
+   "role": "assistant",
+   "type": "message",
+   "status": "completed"
+  }
+ ],
+ "tools": [
+  {
+   "type": "web_search",
+   "search_context_size": "medium",
+   "enable_image_understanding": true,
+   "enable_image_search": true
+  },
+  {
+   "type": "x_search",
+   "to_date": "2020-01-01",
+   "enable_image_understanding": true,
+   "enable_video_understanding": true
+  }
+ ],
+ "usage": {
+  "input_tokens": 7879,
+  "input_tokens_details": {
+   "cached_tokens": 2944
+  },
+  "output_tokens": 908,
+  "output_tokens_details": {
+   "reasoning_tokens": 760
+  },
+  "total_tokens": 8787,
+  "num_sources_used": 0,
+  "num_server_side_tools_used": 2,
+  "cost_in_usd_ticks": 290275500,
+  "server_side_tool_usage_details": {
+   "web_search_calls": 1,
+   "x_search_calls": 1,
+   "x_posts_fetched": 3,
+   "x_users_fetched": 0,
+   "code_interpreter_calls": 0,
+   "file_search_calls": 0,
+   "mcp_calls": 0,
+   "document_search_calls": 0,
+   "image_generation_calls": 0
+  },
+  "context_details": {
+   "input_tokens": 4978,
+   "output_tokens": 504
+  }
+ },
+ "text": {
+  "format": {
+   "type": "json_schema",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "answer": {
+      "type": "string"
+     },
+     "urls": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    },
+    "required": [
+     "answer",
+     "urls"
+    ],
+    "additionalProperties": false
+   }
+  }
+ }
+}
