@@ -1,0 +1,40 @@
+name: Bug report
+description: Something went wrong with a run, a draft, the gate, or the tooling
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you expected and what you got instead.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Media download, keyframes, hashes or OCR
+        - Source search or verification
+        - Gate decision (wrote when it should have abstained, or the reverse)
+        - Draft wording or checks
+        - Submission, kill switch or budget
+        - Eval tools (build, record, replay, components, smoke)
+        - Deployment (systemd or Docker)
+        - Other
+  - type: input
+    id: command
+    attributes:
+      label: Command
+      placeholder: mcnw --config config.toml run
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: Python 3.12, Ubuntu 24.04, ffmpeg 6.1, Tesseract 5.3, or Docker
+  - type: textarea
+    id: logs
+    attributes:
+      label: mcnw doctor output or logs
+      description: Remove API keys and any personal data first.
+      render: json

@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Media Context Note Writer: an AI Community Notes writer for recycled and miscaptioned media"
+abstract: >-
+  A specialist Community Notes AI Note Writer for posts that pair real media with a false story: old photos
+  presented as new, video captioned with the wrong place, game or film footage presented as real, and
+  AI-generated images presented as photographs. It matches media to earlier copies by perceptual hash, proves
+  earlier dates with re-hashed Wayback Machine captures or matching earlier X posts, and drafts a neutral,
+  sourced note only when a deterministic gate passes. Dry-run by default.
+type: software
+authors:
+  - alias: nirholas
+    name: nich
+repository-code: "https://github.com/nirholas/media-context-note-writer"
+url: "https://github.com/nirholas/media-context-note-writer"
+license: Apache-2.0
+version: "0.1.0"
+date-released: "2026-12-19"
+keywords:
+  - Community Notes
+  - AI Note Writer
+  - misinformation
+  - fact-checking
+  - out-of-context media
+  - image provenance
+  - perceptual hashing
+  - reverse image search
+  - Wayback Machine
+  - OCR
+  - Grok
+  - xAI

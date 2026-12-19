@@ -18,7 +18,7 @@ URL_RE = re.compile(r"https?://[^\s<>\"'\]\)]+")
 URL_TRAILING = ".,;:!?)]}>\"'"
 
 # Judgement and opinion words. Calibrated against helpful-rated human media notes
-# (see LEDGER.md, component eval C2): words that helpful notes use routinely, such as
+# (component eval C2, eval/results/components.json): words that helpful notes use routinely, such as
 # "old" or "actually", are deliberately not on this list.
 OPINION_WORDS = {
     "clearly",

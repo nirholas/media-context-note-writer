@@ -1,0 +1,16 @@
+name: Feature request
+description: Suggest a new capability or improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What you want to do
+      description: The problem or use case, such as a kind of miscaptioned media, a source of proof, or a language.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Proposed solution
+      description: If it changes when the writer writes, say how the new case would be proven by code.

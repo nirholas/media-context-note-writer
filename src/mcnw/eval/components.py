@@ -10,7 +10,7 @@ C3. Perceptual-hash thresholds: hash real news images fetched in C1 under common
     edits (resize, recompression, crop, letterbox, caption bar, screenshot frame) and
     against every other image, giving match rates and false-match rates per threshold.
 
-Results go to ``eval/results/components.json`` and are copied into LEDGER.md by hand.
+Results go to ``eval/results/components.json`` and are summarised in README.md by hand.
 """
 
 from __future__ import annotations

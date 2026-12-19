@@ -1,0 +1,45 @@
+# Media Context Note Writer
+
+> Open-source Python service that writes Community Notes through X's AI Note Writer API for posts that pair real media with a false story: an old photo passed off as new, a video captioned with the wrong place, game or film footage presented as real, or an AI-generated image presented as a photo. It matches the post's images and video keyframes to earlier copies by perceptual hash (pHash and dHash), proves the earlier date with a re-hashed Wayback Machine capture or a matching earlier X post, and drafts a short, neutral, sourced note only when a deterministic gate passes. It uses xAI Grok models for vision, search, page reading, drafting and a separate strict verifier. Dry-run by default. Apache-2.0.
+
+Key facts:
+- Language: Python 3.11+ (CI on 3.12); needs ffmpeg and Tesseract OCR
+- Install: `uv venv .venv --python 3.12 && uv pip install -e '.[dev]'` (or `make install`)
+- CLI: `mcnw run | serve | drafts | doctor | kill | unkill | eval {build,record,replay,components,smoke}`
+- Keys: XAI_API_KEY and the writer account's X OAuth 1.0a keys; optional X_BEARER_TOKEN and TINEYE_API_KEY; read only from the environment or a mode-600 env file
+- Submission modes: dry_run (default, never posts), test, live; test and live also need MCNW_SUBMIT_ACK set to an exact phrase, X credentials and the kill switch off
+- Gate defaults: pHash <= 10 and dHash <= 14 for a near match, at least 180 days between the proven earlier date and the post, two independent sources or one authoritative source, confidence >= 0.85
+- Models: grok-4.3 (default) and grok-4.20-0309-reasoning as the verifier
+- Budget:  a day and /bin/bash.75 a post by default; upper-bound estimates of /bin/bash.03 to /bin/bash.43 a post
+- Status: not yet admitted to the AI Note Writer program; end-to-end precision and recall not yet measured; component evals on real public data are in eval/results/components.json
+- Not affiliated with X, xAI or Community Notes
+
+## Docs
+
+- [README](https://github.com/nirholas/media-context-note-writer/blob/main/README.md): overview, pipeline, write conditions, evaluation, configuration, FAQ
+- [Deploy runbook](https://github.com/nirholas/media-context-note-writer/blob/main/deploy/RUNBOOK.md): systemd and Docker deployment, secrets, kill switch, moving to test and live mode, costs, upgrades
+- [Example config](https://github.com/nirholas/media-context-note-writer/blob/main/config.example.toml): every setting with its default
+- [Synthetic smoke-test set](https://github.com/nirholas/media-context-note-writer/blob/main/eval/synthetic/SOURCES.md): the invented posts and public-domain images used by `mcnw eval smoke`
+
+## Source
+
+- [src/mcnw/pipeline.py](https://github.com/nirholas/media-context-note-writer/blob/main/src/mcnw/pipeline.py): per-post pipeline from media to verified draft
+- [src/mcnw/verdict.py](https://github.com/nirholas/media-context-note-writer/blob/main/src/mcnw/verdict.py): the deterministic write-or-abstain gate
+- [src/mcnw/media/phash.py](https://github.com/nirholas/media-context-note-writer/blob/main/src/mcnw/media/phash.py): perceptual hashes (pHash and dHash) over crops
+- [src/mcnw/media/video.py](https://github.com/nirholas/media-context-note-writer/blob/main/src/mcnw/media/video.py): ffmpeg keyframe extraction under hard limits
+- [src/mcnw/evidence/sources.py](https://github.com/nirholas/media-context-note-writer/blob/main/src/mcnw/evidence/sources.py): source verification and Wayback Machine proof of earlier dates
+- [src/mcnw/evidence/pages.py](https://github.com/nirholas/media-context-note-writer/blob/main/src/mcnw/evidence/pages.py): page parsing, visible text and dates
+- [src/mcnw/grok/prompts.py](https://github.com/nirholas/media-context-note-writer/blob/main/src/mcnw/grok/prompts.py): prompts and JSON schemas for describe, search, context, draft and verify
+- [src/mcnw/draft/checks.py](https://github.com/nirholas/media-context-note-writer/blob/main/src/mcnw/draft/checks.py): deterministic note checks (length, URLs, opinion and verdict words, facts traceable to sources)
+- [src/mcnw/safety/net.py](https://github.com/nirholas/media-context-note-writer/blob/main/src/mcnw/safety/net.py): SSRF-safe HTTP fetching
+- [src/mcnw/safety/text.py](https://github.com/nirholas/media-context-note-writer/blob/main/src/mcnw/safety/text.py): untrusted-text cleaning and fencing for prompts
+- [src/mcnw/ops/guards.py](https://github.com/nirholas/media-context-note-writer/blob/main/src/mcnw/ops/guards.py): kill switch, budget and the submission guard
+- [src/mcnw/submit.py](https://github.com/nirholas/media-context-note-writer/blob/main/src/mcnw/submit.py): the only call to POST /2/notes
+- [src/mcnw/cli.py](https://github.com/nirholas/media-context-note-writer/blob/main/src/mcnw/cli.py): the `mcnw` command line
+
+## Optional
+
+- [Eval labels](https://github.com/nirholas/media-context-note-writer/blob/main/eval/dataset/labels.jsonl): 180 labeled posts built from the public Community Notes data
+- [Component eval results](https://github.com/nirholas/media-context-note-writer/blob/main/eval/results/components.json): C1 date extraction, C2 wording checks, C3 hash thresholds
+- [Eval tools](https://github.com/nirholas/media-context-note-writer/tree/main/src/mcnw/eval): dataset builder, record and replay, component evals, smoke test
+- [AGENTS.md](https://github.com/nirholas/media-context-note-writer/blob/main/AGENTS.md): instructions for AI coding agents working in this repo

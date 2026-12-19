@@ -1,11 +1,11 @@
 # Synthetic smoke-test set
 
 **These are not real X posts.** The post text in `posts.json` is invented for the live
-smoke test of the Grok layer (`mcnw eval smoke`, LEDGER "Live Grok smoke test
-(2026-12-19)"). Three posts deliberately miscaption a well-known public-domain news photo
-(wrong place and time); one control post captions its photo correctly. Nothing here is
-used to tune thresholds or to measure precision: that needs the real eval set (owner
-action, LEDGER open item 2).
+smoke test of the Grok layer (`mcnw eval smoke`, run on 2026-12-19). Three posts
+deliberately miscaption a well-known public-domain news photo (wrong place and time);
+one control post captions its photo correctly. Nothing here is
+used to tune thresholds or to measure precision: that needs the real eval set
+(`mcnw eval record` and `mcnw eval replay`, an owner action).
 
 The images were downloaded from Wikimedia Commons on 2026-12-19 and re-encoded the way a
 repost would be (longest side 1024 px, JPEG quality 80, metadata stripped). All four are

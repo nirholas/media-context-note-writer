@@ -1,0 +1,9 @@
+* text=auto eol=lf
+
+# Binary assets
+*.jpg binary
+*.png binary
+
+# Language stats: count the writer, not the eval data
+eval/** linguist-documentation
+tests/fixtures/** linguist-vendored
